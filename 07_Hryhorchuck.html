@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Військові навчальні заклади України</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      color: #f5f5dc; /* світлий пісочний для тексту */
+      background-color: #1b2a1b; /* темно-зелений фон */
+    }
+    header {
+      background: url('https://upload.wikimedia.org/wikipedia/commons/d/dc/First-year_cadets_with_the_Ukrainian_Military_Academy.jpg') center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      text-shadow: 2px 2px 15px #000;
+      color: #f1c40f; /* жовтий акцент */
+    }
+    header p {
+      font-size: 1.3rem;
+      max-width: 700px;
+      background: rgba(27,42,27,0.7); /* темно-зелений напівпрозорий */
+      padding: 10px 20px;
+      border-radius: 10px;
+      color: #f5f5dc;
+    }
+    section {
+      padding: 60px 10%;
+    }
+    .section-title {
+      font-size: 2rem;
+      text-align: center;
+      margin-bottom: 30px;
+      color: #f1c40f; /* жовтий */
+    }
+    .content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: rgba(40,55,40,0.85); /* темно-оливковий фон */
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 25px rgba(0,0,0,0.7);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-bottom: 3px solid #f1c40f; /* жовтий акцент */
+    }
+    .card h3 {
+      color: #f1c40f; /* жовтий заголовок */
+      padding: 10px;
+      margin: 0;
+    }
+    .card p {
+      padding: 0 15px 15px;
+      color: #e0e0c0; /* світлий текст */
+      font-size: 0.95rem;
+    }
+    footer {
+      background: #0f1a0f; /* темно-зелений */
+      text-align: center;
+      padding: 20px;
+      color: #f5f5dc;
+      font-size: 0.9rem;
+    }
+    /* Форма контакту */
+    .contact-section {
+      background-color: #2a3b2a; /* оливковий */
+      color: #f5f5dc;
+      padding: 50px 0;
+      text-align: center;
+    }
+    .contact-section input,
+    .contact-section button {
+      background-color: #3b4f3b; /* темний оливковий */
+      color: #f5f5dc;
+      border: none;
+    }
+    .contact-section label {
+      background-color: #4a5f4a; /* трохи світліший оливковий */
+      color: #f5f5dc;
+    }
+    .contact-section button {
+      background-color: #0072bc; /* синьо-жовтий акцент можна зробити кнопкою */
+      font-weight: 600;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Військові навчальні заклади України</h1>
+    <p>Вступ, підготовка та умови навчання у провідних військових академіях України. Стань частиною захисників Батьківщини!</p>
+  </header>
+
+  <section>
+    <h2 class="section-title">Вступ до військових вишів</h2>
+    <div class="content">
+      <div class="card">
+        <img src="images.jpg" alt="Вступ">
+        <h3>Процес вступу</h3>
+        <p>Кандидати проходять медичну, психологічну та фізичну підготовку. Необхідно подати заяву через електронний кабінет абітурієнта.</p>
+      </div>
+      <div class="card">
+        <img src="https://rubryka.com/wp-content/uploads/2023/11/Vijskovosluzhbovtsi-ZSU-pid-chas-navchan-v-Angliyi.-Foto-MoD-UK.jpg" alt="Підготовка">
+        <h3>Підготовка курсантів</h3>
+        <p>Навчання поєднує теоретичні дисципліни, бойову підготовку, заняття зі стрільби, тактики, зв’язку та командирських навичок.</p>
+      </div>
+      <div class="card">
+        <img src="https://insidedio.blog.gov.uk/wp-content/uploads/sites/29/2023/02/20230216-A-Ukrainian-recruit-during-training-on-the-Defence-Training-Estate-Crown-Copyright-MOD-2023.jpg" alt="Життя курсантів">
+        <h3>Умови навчання</h3>
+        <p>Курсанти забезпечуються житлом, харчуванням, формою та стипендією. Після випуску — гарантоване працевлаштування у ЗСУ.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Мета навчання</h2>
+    <p style="text-align:center; max-width:700px; margin:auto; color:#e0e0c0;">
+      Формування офіцерів нового покоління — морально стійких, освічених, фізично підготовлених та патріотично налаштованих воїнів України.
+    </p>
+  </section>
+
+  <footer>
+    © 2025 Військові навчальні заклади України | Створено з повагою до ЗСУ 💙💛
+  </footer>
+
+  <section id="contact" class="contact-section">
+    <div class="container" style="max-width: 500px; margin: 0 auto;">
+      <h2 style="font-size: 28px; font-weight: 700; margin-bottom: 10px;">Дізнатися більше</h2>
+      <p style="font-size: 16px; margin-bottom: 30px;">
+        Заповніть форму, щоб наш спеціаліст зв'язався з вами.
+      </p>
+
+      <form style="display: flex; flex-direction: column; gap: 20px;">
+        <input type="text" placeholder="Ваше ім'я" style="padding: 12px; border-radius: 6px;">
+        <input type="email" placeholder="Email" style="padding: 12px; border-radius: 6px;">
+        <input type="tel" placeholder="Номер телефону" style="padding: 12px; border-radius: 6px;">
+        
+        <div style="text-align: left;">
+          <label for="birth" style="display: block; margin-bottom: 5px;">Дата вашого народження:</label>
+          <input type="date" id="birth" style="width: 100%; padding: 12px; border-radius: 6px;">
+        </div>
+
+        <label for="resume" style="padding: 12px; border-radius: 6px; display: flex; align-items: center; justify-content: center; cursor: pointer; gap: 10px;">
+          📎 <span>Прикріпити резюме (PDF/DOC)</span>
+          <input type="file" id="resume" accept=".pdf,.doc,.docx" style="display: none;">
+        </label>
+
+        <button type="submit" style="padding: 12px; border-radius: 6px; font-weight: 600;">
+          Надіслати
+        </button>
+      </form>
+    </div>
+  </section>
+
+</body>
+</html>
